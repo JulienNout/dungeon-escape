@@ -1,0 +1,49 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Ancient Entry Cave",
+      "state": "light",
+      "items": [],
+      "exits": { "north": 2 }
+    },
+    {
+      "id": 2,
+      "name": "Hall of Echoes",
+      "state": "light",
+      "items": ["torch"],
+      "exits-locked": { "north": 4},
+      "exits": { "south": 1, "west": 3, "north": 4 }
+
+    },
+    {
+      "id": 3,
+      "name": "Collapsed Armory",
+      "state": "dark",
+      "items": ["key"],
+      "exits": { "east": 2 }
+    },
+    {
+      "id": 4,
+      "name": "Crystal Chamber",
+      "state": "light",
+      "items": [],
+      "exits-locked": { "north": 6},
+      "exits": { "south": 2, "east": 5, "north": 6 }
+    },
+    {
+      "id": 5,
+      "name": "Forgotten Throne Room",
+      "state": "light",
+      "items": ["key"],
+      "exits": { "west": 4 }
+    },
+    {
+      "id": 6,
+      "name": "Forgotten Throne Room",
+      "state": "light",
+      "items": [],
+      "exits": { "south": 4 }
+    }
+  ]
+}
